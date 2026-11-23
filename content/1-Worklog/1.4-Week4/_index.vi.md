@@ -13,7 +13,7 @@ pre: " <b> 1.4. </b> "
 * Rà soát các chức năng và giao diện trên môi trường local; hoàn thiện tài liệu phục vụ bàn giao.
 * Tiếp thu kiến thức từ mentor về ứng dụng AI trong phỏng vấn ứng viên, xây dựng sản phẩm cùng Kiro Crew và AWS AI PenTesting.
 
-### Các công việc đã thực hiện trong tuần:
+### Các công việc cần triển khai trong tuần này:
 
 | Thứ | Công việc | Ngày bắt đầu | Ngày hoàn thành | Nguồn tài liệu |
 | --- | --- | --- | --- | --- |
@@ -32,5 +32,3 @@ pre: " <b> 1.4. </b> "
 * Quan sát sản phẩm demo ứng dụng AI trong phỏng vấn ứng viên qua phần chia sẻ của mentor; có thêm góc nhìn về cách đưa AI vào bài toán thực tế.
 * Được giới thiệu cách xây dựng sản phẩm cùng Kiro Crew, hiểu khái quát cách phối hợp các AI agent để hỗ trợ công việc phát triển phần mềm.
 * Tiếp cận kiến thức về AWS AI PenTesting, hiểu vai trò của AI trong hỗ trợ phát hiện, xác minh lỗ hổng và đề xuất khắc phục khi đánh giá bảo mật ứng dụng.
-
-Trạng thái cuối tuần: Hoàn thành đợt nâng cấp tài khoản, đặt vé và quản trị trên môi trường local. Hạ tầng ứng dụng chưa triển khai lên AWS; chức năng đặt vé chưa bao gồm thanh toán.

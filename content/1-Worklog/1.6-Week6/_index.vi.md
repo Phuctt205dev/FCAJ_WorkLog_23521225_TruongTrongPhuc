@@ -12,7 +12,7 @@ pre: " <b> 1.6. </b> "
 * Triển khai thử ứng dụng và thu hồi tài nguyên sau khi hoàn thành.
 * Cập nhật giao diện và tìm hiểu cách tự động hóa quá trình triển khai.
 
-### Các công việc đã thực hiện trong tuần:
+### Các công việc cần triển khai trong tuần này:
 
 | Thứ | Công việc | Ngày bắt đầu | Ngày hoàn thành | Nguồn tài liệu |
 | --- | --- | --- | --- | --- |
@@ -29,5 +29,3 @@ Một số tài liệu AWS và Terraform trong bảng được đối chiếu b�
 * Cập nhật giao diện về màu sắc, bo góc, điều hướng và lưu tùy chọn hiển thị. Kiểm tra đóng gói giao diện thành công.
 * Hoàn thành một lượt triển khai thử lên AWS, sau đó thu hồi các tài nguyên của lượt thử và bổ sung công cụ hỗ trợ kiểm kê.
 * Tìm hiểu GitHub Actions để kiểm tra và triển khai ứng dụng tự động trong giai đoạn tiếp theo.
-
-Trạng thái cuối tuần: Đã triển khai thử và thu hồi tài nguyên sau thử nghiệm. Cần tiếp tục kiểm tra các chức năng trên AWS, hoàn thiện giám sát và thực hiện kiểm thử tải.

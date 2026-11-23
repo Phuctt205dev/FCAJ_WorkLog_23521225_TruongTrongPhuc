@@ -12,7 +12,7 @@ pre: " <b> 1.1. </b> "
 * Tìm hiểu các nguồn học tập, cách ghi Worklog và cấu trúc trình bày Workshop.
 * Phân tích bài toán và xây dựng Proposal cho đề tài Online Event Registration Platform trên AWS, xác định kiến trúc và kế hoạch triển khai ban đầu.
 
-### Các công việc đã thực hiện trong tuần:
+### Các công việc cần triển khai trong tuần này:
 
 | Thứ | Công việc | Ngày bắt đầu | Ngày hoàn thành | Nguồn tài liệu |
 | --- | --- | --- | --- | --- |
@@ -29,5 +29,3 @@ pre: " <b> 1.1. </b> "
 * Xác định phương án kiểm soát chi phí: phát triển ứng dụng trên môi trường local, dùng RDS Single-AZ cho Workshop và sử dụng Terraform để tạo, dọn dẹp hạ tầng phục vụ kiểm thử hoặc demo.
 * Định hướng sử dụng CloudWatch và SNS để giám sát, cảnh báo; nghiên cứu IAM, Systems Manager và Secrets Manager phục vụ bảo mật, quản trị hệ thống. Tìm hiểu phương án CI/CD với CodePipeline, CodeBuild và CodeDeploy, bao gồm Blue/Green Deployment và Rollback.
 * Lập lộ trình triển khai và các kịch bản kiểm thử: hoạt động bình thường, lượng truy cập tăng đột biến, lỗi EC2 hoặc ứng dụng, đăng ký đồng thời, triển khai phiên bản mới và xử lý triển khai thất bại; xây dựng luồng demo tương ứng.
-
-Trạng thái cuối tuần: Hoàn thành giai đoạn làm quen, nghiên cứu và lập kế hoạch; chưa triển khai hạ tầng AWS thực tế.

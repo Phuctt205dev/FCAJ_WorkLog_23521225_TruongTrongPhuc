@@ -12,7 +12,7 @@ pre: " <b> 1.2. </b> "
 * Hoàn thiện kế hoạch thực hiện dự án trong 8 tuần và các kịch bản kiểm thử.
 * Chuẩn bị môi trường local và bộ khung project để bắt đầu phát triển ứng dụng.
 
-### Các công việc đã thực hiện trong tuần:
+### Các công việc cần triển khai trong tuần này:
 
 | Thứ | Công việc | Ngày bắt đầu | Ngày hoàn thành | Nguồn tài liệu |
 | --- | --- | --- | --- | --- |
@@ -27,5 +27,3 @@ pre: " <b> 1.2. </b> "
 * Thiết kế 5 kịch bản kiểm thử: tranh những chỗ cuối cùng, gửi lại yêu cầu đăng ký, lưu lượng tăng rồi giảm, truy cập API quản trị khi không có quyền và triển khai phiên bản lỗi rồi quay lại bản tốt. Các kịch bản đã có hướng thực hiện và tiêu chí đánh giá, chưa được thực thi.
 * Xác định giới hạn cho bài thử tải dự kiến: từ 1 đến 5 request/giây, mỗi lượt kéo dài 2 phút; hai phần đọc và đăng ký dự kiến khoảng 600 request, chưa tính yêu cầu chuẩn bị. Yêu cầu script có thời hạn, điều kiện dừng và không tự retry trong lượt đo đầu; kết quả chỉ phản ánh mức tải đã thử.
 * Hoàn thành môi trường local và bộ khung project trên Windows 11: môi trường Python riêng, cấu trúc thư mục, repository trên GitHub, DynamoDB Local, API mẫu và frontend mẫu. Kiểm tra đọc/ghi, khả năng giữ dữ liệu sau khi khởi động lại, API /health và kết nối frontend–backend; hoàn thiện hướng dẫn chạy.
-
-Trạng thái cuối tuần: Môi trường local và bộ khung project đã sẵn sàng. Các chức năng nghiệp vụ đăng ký sự kiện chưa hoàn thành; các bài kiểm thử hệ thống mới ở mức kế hoạch; hạ tầng ứng dụng trên AWS chưa được triển khai.

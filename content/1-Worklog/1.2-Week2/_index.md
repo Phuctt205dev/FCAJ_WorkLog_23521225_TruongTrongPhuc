@@ -12,7 +12,7 @@ pre: " <b> 1.2. </b> "
 * Finalize the eight-week project plan and test scenarios.
 * Prepare the local environment and project skeleton to begin application development.
 
-### Tasks completed this week:
+### Tasks to be carried out this week:
 
 | Day | Task | Start Date | Completion Date | Reference Material |
 | --- | --- | --- | --- | --- |
@@ -27,5 +27,3 @@ pre: " <b> 1.2. </b> "
 * Designed five test scenarios: competing for the last remaining places, resubmitting registration requests, traffic rising and falling, accessing administrative APIs without authorization, and deploying a faulty version before reverting to a working version. Execution approaches and evaluation criteria have been defined, but the scenarios have not yet been executed.
 * Defined limits for the planned load tests: 1 to 5 requests per second, with each run lasting two minutes; the read and registration tests are expected to total approximately 600 requests, excluding preparation requests. The defined requirements include time limits, stop conditions, no automatic retries during the first measurement run, and conclusions limited to the tested load.
 * Completed the local environment and project skeleton on Windows 11: an isolated Python environment, directory structure, GitHub repository, DynamoDB Local, a sample API, and a sample frontend. Verified reads, writes, data persistence after restarting, the /health API, and frontend–backend connectivity; completed the local setup instructions.
-
-End-of-week status: The local environment and project skeleton are ready. Event registration business features are not yet complete; system tests remain at the planning stage; the application infrastructure has not yet been deployed on AWS.

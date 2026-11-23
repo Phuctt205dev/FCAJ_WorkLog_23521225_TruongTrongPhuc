@@ -1,57 +1,29 @@
 ---
 title: "Week 7 Worklog"
-date: 2024-01-01
+date: 2026-11-13
 weight: 7
 chapter: false
 pre: " <b> 1.7. </b> "
 ---
-{{% notice warning %}} 
-⚠️ **Note:** The following information is for reference purposes only. Please **do not copy verbatim** for your own report, including this warning.
-{{% /notice %}}
-
 
 ### Week 7 Objectives:
 
-* Connect and get acquainted with members of First Cloud AI Journey.
-* Understand basic AWS services, how to use the console & CLI.
+* Check the application and infrastructure configuration after the trial deployment.
+* Add tools for monitoring and testing the application on AWS.
+* Evaluate responsiveness and booking accuracy when multiple users access the application.
 
 ### Tasks to be carried out this week:
-| Day | Task                                                                                                                                                                                                   | Start Date | Completion Date | Reference Material                        |
-| --- | ------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------ | ---------- | --------------- | ----------------------------------------- |
-| 2   | - Get acquainted with FCAJ members <br> - Read and take note of internship unit rules and regulations                                                                                                   | 08/11/2025 | 08/11/2025      |
-| 3   | - Learn about AWS and its types of services <br>&emsp; + Compute <br>&emsp; + Storage <br>&emsp; + Networking <br>&emsp; + Database <br>&emsp; + ... <br>                                              | 08/12/2025 | 08/12/2025      | <https://cloudjourney.awsstudygroup.com/> |
-| 4   | - Create AWS Free Tier account <br> - Learn about AWS Console & AWS CLI <br> - **Practice:** <br>&emsp; + Create AWS account <br>&emsp; + Install & configure AWS CLI <br> &emsp; + How to use AWS CLI | 08/13/2025 | 08/13/2025      | <https://cloudjourney.awsstudygroup.com/> |
-| 5   | - Learn basic EC2: <br>&emsp; + Instance types <br>&emsp; + AMI <br>&emsp; + EBS <br>&emsp; + ... <br> - SSH connection methods to EC2 <br> - Learn about Elastic IP   <br>                            | 08/14/2025 | 08/15/2025      | <https://cloudjourney.awsstudygroup.com/> |
-| 6   | - **Practice:** <br>&emsp; + Launch an EC2 instance <br>&emsp; + Connect via SSH <br>&emsp; + Attach an EBS volume                                                                                     | 08/15/2025 | 08/15/2025      | <https://cloudjourney.awsstudygroup.com/> |
 
+| Day | Task | Start Date | Completion Date | Reference Material |
+| --- | --- | --- | --- | --- |
+| Wednesday | - Check backend functionality in the local environment.<br>- Check the format and validity of the Terraform configuration. | 11 Nov 2026 | 11 Nov 2026 | [Python unittest](https://docs.python.org/3/library/unittest.html); [Terraform](https://developer.hashicorp.com/terraform/cli/run) |
+| Friday | - Build and deploy a CloudWatch dashboard and alarms for errors and response time.<br>- Update the testing tool to connect to the application on AWS, prepare test data, and display results.<br>- Test reading data and booking tickets with different numbers of users; compare results with application data and monitoring metrics. | 13 Nov 2026 | 13 Nov 2026 | [CloudWatch Dashboard](https://docs.aws.amazon.com/AmazonCloudWatch/latest/monitoring/CloudWatch_Dashboards.html); [CloudWatch Alarms](https://docs.aws.amazon.com/AmazonCloudWatch/latest/monitoring/AlarmThatSendsEmail.html); [Lambda monitoring](https://docs.aws.amazon.com/lambda/latest/dg/monitoring-metrics-types.html); [Grafana k6](https://grafana.com/docs/k6/latest/using-k6/scenarios/executors/ramping-vus/) |
 
 ### Week 7 Achievements:
 
-* Understood what AWS is and mastered the basic service groups: 
-  * Compute
-  * Storage
-  * Networking 
-  * Database
-  * ...
-
-* Successfully created and configured an AWS Free Tier account.
-
-* Became familiar with the AWS Management Console and learned how to find, access, and use services via the web interface.
-
-* Installed and configured AWS CLI on the computer, including:
-  * Access Key
-  * Secret Key
-  * Default Region
-  * ...
-
-* Used AWS CLI to perform basic operations such as:
-
-  * Check account & configuration information
-  * Retrieve the list of regions
-  * View EC2 service
-  * Create and manage key pairs
-  * Check information about running services
-  * ...
-
-* Acquired the ability to connect between the web interface and CLI to manage AWS resources in parallel.
-* ...
+* Passed 63 local backend tests; 12 integration tests were not run. The Terraform configuration passed formatting and validation checks.
+* Built a CloudWatch dashboard and two alarms for errors and response time; metrics were observed while testing registration and login.
+* Updated the testing tool to work with the application on AWS, prepare test users and events, monitor progress, and check data after each run.
+* Successfully tested reading data with 100 concurrent users. The 500-user test did not pass because some requests failed when the system reached its processing limit.
+* Tested booking with small groups and checked ticket and remaining seat counts. Some runs with more people competing for tickets encountered technical errors even though the data checks passed.
+* Identified the Lambda concurrency limit of 10 and used monitoring results to investigate errors observed during load testing.

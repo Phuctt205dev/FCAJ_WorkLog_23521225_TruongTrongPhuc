@@ -13,7 +13,7 @@ pre: " <b> 1.4. </b> "
 * Review functionality and layouts locally; complete documentation for handover.
 * Learn from mentors about AI in candidate interviews, building products with Kiro Crew, and AWS AI PenTesting.
 
-### Tasks completed this week:
+### Tasks to be carried out this week:
 
 | Day | Task | Start Date | Completion Date | Reference Material |
 | --- | --- | --- | --- | --- |
@@ -32,5 +32,3 @@ pre: " <b> 1.4. </b> "
 * Watched the mentors' demo of AI in candidate interviews and gained a practical perspective on applying AI to real-world problems.
 * Received an introduction to building products with Kiro Crew and gained a general understanding of coordinating AI agents to support software development.
 * Learned about AWS AI PenTesting and the role of AI in supporting vulnerability discovery, validation, and remediation recommendations during application security assessments.
-
-End-of-week status: Completed the account, booking, and administration upgrade locally. Application infrastructure has not been deployed on AWS; booking does not include payment.

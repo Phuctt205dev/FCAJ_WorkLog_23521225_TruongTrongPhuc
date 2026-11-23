@@ -12,7 +12,7 @@ pre: " <b> 1.3. </b> "
 * Complete the event management interface, coordinate API integration, and agree on rules that protect registration data.
 * Check functionality, responsive layouts, and integration results locally; update project documentation.
 
-### Tasks completed this week:
+### Tasks to be carried out this week:
 
 | Day | Task | Start Date | Completion Date | Reference Material |
 | --- | --- | --- | --- | --- |
@@ -26,8 +26,6 @@ pre: " <b> 1.3. </b> "
 * Completed the interface for listing, searching, creating, editing, and deleting events, as well as opening and closing registration. The administration form supports the event name, category, time in the Vietnam time zone, location, organizer, capacity, and content, while remaining consistent with the existing design.
 * Coordinated frontend integration with the administration APIs and updated the API contract to version 2. Login sessions survive page reloads and are revoked on logout; selecting a role in the interface does not grant administrator permissions.
 * Learned how the frontend and backend work together to enforce permissions, protect sessions with HttpOnly/SameSite cookies, and perform CSRF/Origin checks. Rules that block deletion when places are occupied, preserve occupied places, and detect version conflicts were checked during the upgrade.
-* The upgrade worklog records shared test results of 45 passing unit tests and 2 passing integration tests. Last-place contention, duplicate emails, access permissions, session management, and concurrent updates were checked.
+* Shared test results of the upgrade: 45 unit tests and 2 integration tests passed. Last-place contention, duplicate emails, access permissions, session management, and concurrent updates were checked.
 * Frontend build/lint and SAM build/validation passed; two existing Fast Refresh warnings remain in Button and Badge. Edge headless checks covered the main flows, and the new pages showed no horizontal overflow at widths of 320, 375, 414, 768, and 1280 px. Test script content was displayed as text without execution.
 * Updated local setup documentation, the API contract, the data model, and security rules. Tried the application again with an administrator account, checked backend readiness, and clarified the difference between simulated occupied places in seed data and actual registration records.
-
-End-of-week status: Completed the role selection and event administration upgrade locally. The application infrastructure has not been deployed on AWS.

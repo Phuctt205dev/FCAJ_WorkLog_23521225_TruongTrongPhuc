@@ -12,7 +12,7 @@ pre: " <b> 1.3. </b> "
 * Hoàn thiện giao diện quản lý sự kiện, phối hợp tích hợp API và thống nhất các quy tắc bảo vệ dữ liệu đăng ký.
 * Kiểm tra chức năng, giao diện responsive và kết quả tích hợp trên môi trường local; cập nhật tài liệu dự án.
 
-### Các công việc đã thực hiện trong tuần:
+### Các công việc cần triển khai trong tuần này:
 
 | Thứ | Công việc | Ngày bắt đầu | Ngày hoàn thành | Nguồn tài liệu |
 | --- | --- | --- | --- | --- |
@@ -26,8 +26,6 @@ pre: " <b> 1.3. </b> "
 * Hoàn thiện giao diện danh sách, tìm kiếm, thêm/sửa/xóa và mở/đóng đăng ký. Form quản trị hỗ trợ tên, danh mục, thời gian theo giờ Việt Nam, địa điểm, đơn vị tổ chức, sức chứa và nội dung sự kiện; giữ nhất quán với thiết kế có sẵn.
 * Phối hợp tích hợp frontend với các API quản trị và cập nhật API contract phiên bản 2. Luồng đăng nhập giữ được phiên khi tải lại và thu hồi phiên khi đăng xuất; chọn vai trò trên giao diện không tự cấp quyền quản trị.
 * Nắm được cách phối hợp giữa giao diện và backend để kiểm tra quyền, bảo vệ phiên bằng cookie HttpOnly/SameSite và kiểm tra CSRF/Origin. Các quy tắc chặn xóa khi có chỗ dùng, bảo toàn số chỗ đã dùng và phát hiện xung đột phiên bản đã được kiểm tra trong đợt nâng cấp.
-* Kết quả kiểm thử chung của đợt nâng cấp được ghi nhận trong nhật ký: 45 unit test và 2 integration test đạt. Các tình huống tranh chỗ cuối, trùng email, quyền truy cập, quản lý phiên và cập nhật đồng thời đã được kiểm tra.
+* Kết quả kiểm thử chung của đợt nâng cấp: 45 unit test và 2 integration test đạt. Các tình huống tranh chỗ cuối, trùng email, quyền truy cập, quản lý phiên và cập nhật đồng thời đã được kiểm tra.
 * Frontend build/lint và SAM build/validate đạt; frontend còn hai cảnh báo Fast Refresh cũ tại Button và Badge. Kiểm tra Edge headless ghi nhận các luồng chính hoạt động; các trang mới không tràn ngang tại chiều rộng 320, 375, 414, 768 và 1280 px. Nội dung script thử nghiệm hiển thị như văn bản, không thực thi.
 * Cập nhật tài liệu chạy local, API contract, mô hình dữ liệu và quy tắc bảo mật. Dùng thử lại ứng dụng với tài khoản quản trị, kiểm tra trạng thái backend và phân biệt số chỗ mô phỏng trong dữ liệu mẫu với bản ghi đăng ký thực tế.
-
-Trạng thái cuối tuần: Hoàn thành đợt nâng cấp vai trò và quản trị sự kiện trên môi trường local. Hạ tầng ứng dụng chưa triển khai lên AWS.

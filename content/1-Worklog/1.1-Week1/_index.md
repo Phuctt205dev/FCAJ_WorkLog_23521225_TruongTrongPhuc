@@ -12,7 +12,7 @@ pre: " <b> 1.1. </b> "
 * Explore learning resources, how to maintain a Worklog, and the structure of Workshop documentation.
 * Analyze the problem and develop a Proposal for the Online Event Registration Platform on AWS, defining the initial architecture and implementation plan.
 
-### Tasks completed this week:
+### Tasks to be carried out this week:
 
 | Day | Task | Start Date | Completion Date | Reference Material |
 | --- | --- | --- | --- | --- |
@@ -29,5 +29,3 @@ pre: " <b> 1.1. </b> "
 * Defined a cost control approach: develop the application locally, use RDS Single-AZ for the Workshop, and use Terraform to provision and clean up infrastructure for testing or demonstrations.
 * Planned to use CloudWatch and SNS for monitoring and alerting; researched IAM, Systems Manager, and Secrets Manager for security and system administration. Studied a CI/CD approach using CodePipeline, CodeBuild, and CodeDeploy, including Blue/Green Deployment and Rollback.
 * Developed an implementation roadmap and test scenarios covering normal operation, traffic spikes, EC2 or application failures, concurrent registrations, new version deployments, and failed deployments; planned the corresponding demo flow.
-
-End-of-week status: Completed the orientation, research, and planning phase; AWS infrastructure has not yet been deployed.

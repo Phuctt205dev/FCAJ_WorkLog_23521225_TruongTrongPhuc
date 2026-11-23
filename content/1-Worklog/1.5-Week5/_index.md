@@ -12,7 +12,7 @@ pre: " <b> 1.5. </b> "
 * Prepare tools and a working account, and verify application packaging on the deployment machine.
 * Estimate costs, configure budget tracking, and define resource cleanup after testing.
 
-### Tasks completed this week:
+### Tasks to be carried out this week:
 
 | Day | Task | Start Date | Completion Date | Reference Material |
 | --- | --- | --- | --- | --- |
@@ -25,5 +25,3 @@ pre: " <b> 1.5. </b> "
 * Prepared tools and a working account on the deployment machine; signed in to AWS CLI and successfully verified frontend and backend packaging. Completed the environment preparation needed to proceed with infrastructure deployment.
 * Estimated costs within the learning budget and configured budget tracking and alert thresholds in AWS Budgets to support cost control during testing.
 * Completed the environment setup guide and the procedure for checking functionality, saving evidence, and removing resources after testing; defined how to run a deployment trial while preserving local data.
-
-End-of-week status: Completed planning and deployment environment preparation. Application configuration still needs adjustment and deployment permissions need verification; the application has not been deployed or load-tested on AWS.

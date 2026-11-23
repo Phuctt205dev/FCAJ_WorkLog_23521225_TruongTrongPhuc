@@ -12,7 +12,7 @@ pre: " <b> 1.5. </b> "
 * Chuẩn bị công cụ, tài khoản làm việc và kiểm tra khả năng đóng gói ứng dụng trên máy triển khai.
 * Lập dự toán, cấu hình theo dõi ngân sách và xác định cách thu hồi tài nguyên sau thử nghiệm.
 
-### Các công việc đã thực hiện trong tuần:
+### Các công việc cần triển khai trong tuần này:
 
 | Thứ | Công việc | Ngày bắt đầu | Ngày hoàn thành | Nguồn tài liệu |
 | --- | --- | --- | --- | --- |
@@ -25,7 +25,3 @@ pre: " <b> 1.5. </b> "
 * Chuẩn bị công cụ và tài khoản làm việc trên máy triển khai; đăng nhập AWS CLI và kiểm tra đóng gói frontend, backend thành công. Hoàn thành bước chuẩn bị môi trường để tiếp tục triển khai hạ tầng.
 * Lập dự toán phù hợp với ngân sách học tập, cấu hình theo dõi ngân sách và ngưỡng cảnh báo trên AWS Budgets để hỗ trợ kiểm soát chi phí trong quá trình thử nghiệm.
 * Hoàn thiện hướng dẫn chuẩn bị môi trường và quy trình kiểm tra, lưu minh chứng, thu hồi tài nguyên sau thử nghiệm; xác định cách triển khai thử mà vẫn giữ dữ liệu local.
-
-Trạng thái cuối tuần: Hoàn thành kế hoạch và bước chuẩn bị môi trường triển khai. Cần tiếp tục hoàn thiện cấu hình ứng dụng và xác minh quyền triển khai; ứng dụng chưa được triển khai hoặc kiểm thử tải trên AWS.
-
-

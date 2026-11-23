@@ -12,7 +12,7 @@ pre: " <b> 1.6. </b> "
 * Deploy the application for a trial and remove the resources after testing.
 * Update the interface and explore deployment automation.
 
-### Tasks completed this week:
+### Tasks to be carried out this week:
 
 | Day | Task | Start Date | Completion Date | Reference Material |
 | --- | --- | --- | --- | --- |
@@ -29,5 +29,3 @@ Some AWS and Terraform references in the table were reviewed after the work was 
 * Updated interface colors, rounded corners, navigation, and saved display preferences. The frontend build completed successfully.
 * Completed a trial deployment to AWS, removed the trial resources afterward, and added a tool to help check the remaining resources.
 * Explored GitHub Actions for automated application checks and deployment in a later phase.
-
-End-of-week status: Completed a trial deployment and removed its resources afterward. AWS functional testing, monitoring, and load testing remain to be completed.
