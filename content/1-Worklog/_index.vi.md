@@ -6,7 +6,7 @@ chapter: false
 pre: " <b> 1. </b> "
 ---
 
-Worklog ghi lại công việc theo từng tuần trong thời gian thực tập tại FCAJ. Hiện đã hoàn thành 8 tuần: 7 tuần đầu xây dựng nền tảng đăng ký sự kiện trực tuyến trên AWS, tuần 8 tìm hiểu Amazon ECS Gateway.
+Worklog ghi lại công việc theo từng tuần trong thời gian thực tập tại FCAJ. 7 tuần đầu xây dựng nền tảng đăng ký sự kiện trực tuyến trên AWS, tuần 8 và tuần 10 tìm hiểu Amazon ECS Gateway và AWS Lambda Web Functions.
 
 **Tuần 1:** [Làm quen FCAJ và xây dựng Proposal cho đề tài](1.1-week1/)
 
@@ -26,7 +26,7 @@ Worklog ghi lại công việc theo từng tuần trong thời gian thực tập
 
 **Tuần 9:** [Làm công việc I...](1.9-week9/)
 
-**Tuần 10:** [Làm công việc L...](1.10-week10/)
+**Tuần 10:** [Tìm hiểu AWS Lambda Web Functions và viết bài chia sẻ](1.10-week10/)
 
 **Tuần 11:** [Làm công việc M...](1.11-week11/)
 

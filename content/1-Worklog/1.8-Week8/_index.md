@@ -9,14 +9,15 @@ pre: " <b> 1.8. </b> "
 ### Week 8 Objectives:
 
 * Learn Amazon ECS Gateway from official AWS documentation.
-* Share it as a Vietnamese article in the AWS Study Group VN Facebook group.
+* Share it as an article in the AWS Study Group VN Facebook group.
 * Create an illustration diagram for the article.
 
 ### Tasks to be carried out this week:
 
 | Day | Task | Start Date | Completion Date | Reference Material |
 | --- | --- | --- | --- | --- |
-| Friday | - Study Amazon ECS Gateway, an AWS feature that automatically manages ingress (the entry path for external traffic) for ECS services, from the AWS launch blog and the Amazon ECS Developer Guide.<br>- Write a Vietnamese knowledge-sharing article on ECS Gateway.<br>- Draw an illustration diagram with draw.io and AWS icons.<br>- Publish the article in the AWS Study Group VN Facebook group. | 20 Nov 2026 | 20 Nov 2026 | [AWS News Blog](https://aws.amazon.com/blogs/aws/introducing-amazon-ecs-gateway-a-fully-managed-ingress-solution-for-ecs-services/); [Amazon ECS Developer Guide](https://docs.aws.amazon.com/AmazonECS/latest/developerguide/gateway-overview.html); [AWS Architecture Icons](https://aws.amazon.com/architecture/icons/) |
+| Wednesday | - Study Amazon ECS Gateway, an AWS feature that automatically manages ingress (the entry path for external traffic) for ECS services, from the AWS launch blog and the Amazon ECS Developer Guide. | 18 Nov 2026 | 18 Nov 2026 | [AWS News Blog](https://aws.amazon.com/blogs/aws/introducing-amazon-ecs-gateway-a-fully-managed-ingress-solution-for-ecs-services/); [Amazon ECS Developer Guide](https://docs.aws.amazon.com/AmazonECS/latest/developerguide/gateway-overview.html) |
+| Friday | - Write a knowledge-sharing article on ECS Gateway.<br>- Draw an illustration diagram.<br>- Publish the article in the AWS Study Group VN Facebook group. | 20 Nov 2026 | 20 Nov 2026 | |
 
 ### Week 8 Achievements:
 
