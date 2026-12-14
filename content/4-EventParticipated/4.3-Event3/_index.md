@@ -1,126 +1,101 @@
 ---
 title: "Event 3"
-date: 2024-01-01
+date: 2026-12-12
 weight: 3
 chapter: false
 pre: " <b> 4.3. </b> "
 ---
 
-{{% notice warning %}}
-⚠️ **Note:** The information below is for reference purposes only. Please **do not copy it verbatim** into your report, including this warning.
-{{% /notice %}}
-
-# Summary Report: “GenAI-powered App-DB Modernization workshop”
+# Summary Report: “Cloud Mastery x FCAJ: CloudOps”
 
 ### Event Objectives
 
-- Share best practices in modern application design
-- Introduce Domain-Driven Design (DDD) and event-driven architecture
-- Provide guidance on selecting the right compute services
-- Present AI tools to support the development lifecycle
+- Provide a big picture of CloudOps in large enterprises
+- Share real experience in operating, connecting and keeping systems resilient on AWS
+- Connect the FCAJ community and fellow students
+- Close the Cloud Mastery series between FPT University and FCAJ
 
 ### Speakers
 
-- **Jignesh Shah** – Director, Open Source Databases
-- **Erica Liu** – Sr. GTM Specialist, AppMod
-- **Fabrianne Effendi** – Assc. Specialist SA, Serverless Amazon Web Services
+- **Duy Khanh** – NAB
+- **Phuc Khang** – FCAJ Member
+- **Le Luc** – LPC Co., Ltd
+- **Duy Khiem** – Styl Solutions
+- **Do Hoang Hieu** – LPC Co., Ltd
 
 ### Key Highlights
 
-#### Identifying the drawbacks of legacy application architecture
+#### From Secure Code to Safe Release
 
-- Long product release cycles → Lost revenue/missed opportunities  
-- Inefficient operations → Reduced productivity, higher costs  
-- Non-compliance with security regulations → Security breaches, loss of reputation  
+- **Shift-Left Security**: Integrate vulnerability scanning (Snyk) right when code is written
+- **Release strategies**: Rolling, Blue/Green and Canary
+- **Feature Flag**: Combined with the strategies above to deliver new features smoothly with no downtime
 
-#### Transitioning to modern application architecture – Microservices
+#### Build, Heal, Break: Autonomous Cloud Operations on AWS
 
-Migrating to a modular system — each function is an **independent service** communicating via **events**, built on three core pillars:
+- **Bottleneck**: The CloudOps team is overloaded by manual requests
+- **Build**: Self-service platform (Backstage) and a temporary environment for each Pull Request
+- **Break**: Controlled Chaos Engineering on AWS FIS
+- **Heal**: Closed self-healing loop towards Agentic Ops
 
-- **Queue Management**: Handle asynchronous tasks  
-- **Caching Strategy**: Optimize performance  
-- **Message Handling**: Flexible inter-service communication  
+#### VPC Peering & Transit Gateway
 
-#### Domain-Driven Design (DDD)
+- **Context**: Strict multi-account separation in banking
+- **Choosing the connection**: Direct VPC Peering or Transit Gateway
+- **Combination**: Inspection VPC and Hybrid Cloud (VPN/Direct Connect) to optimize both security and operating cost
 
-- **Four-step method**: Identify domain events → arrange timeline → identify actors → define bounded contexts  
-- **Bookstore case study**: Demonstrates real-world DDD application  
-- **Context mapping**: 7 patterns for integrating bounded contexts  
+#### Collapse or Survive: When an Availability Zone fails
 
-#### Event-Driven Architecture
-
-- **3 integration patterns**: Publish/Subscribe, Point-to-point, Streaming  
-- **Benefits**: Loose coupling, scalability, resilience  
-- **Sync vs async comparison**: Understanding the trade-offs  
-
-#### Compute Evolution
-
-- **Shared Responsibility Model**: EC2 → ECS → Fargate → Lambda  
-- **Serverless benefits**: No server management, auto-scaling, pay-for-value  
-- **Functions vs Containers**: Criteria for appropriate choice  
-
-#### Amazon Q Developer
-
-- **SDLC automation**: From planning to maintenance  
-- **Code transformation**: Java upgrade, .NET modernization  
-- **AWS Transform agents**: VMware, Mainframe, .NET migration  
+- **Problem**: Multi-AZ architectures that are right in theory still fail in practice
+- **Gray Failure**: The failure that hides behind healthy signals
+- **Metrics and principles**: RTO/RPO/SLO and Static Stability
+- **Response**: ARC Zonal Shift
 
 ### Key Takeaways
 
-#### Design Mindset
+#### Operations Mindset
 
-- **Business-first approach**: Always start from the business domain, not the technology  
-- **Ubiquitous language**: Importance of a shared vocabulary between business and tech teams  
-- **Bounded contexts**: Identifying and managing complexity in large systems  
+- **Shift-Left Security**: A flaw fixed while code is being written costs less than one found at release, and scanning at that stage turns security from a final gate into a continuous step
+- **Release strategies and Feature Flag**: Each strategy balances rollback speed, cost and blast radius. Blue/Green rolls back fastest but needs a duplicate environment, Rolling is cheapest but slow to undo, and Canary exposes only a few users first. A Feature Flag separates deploying from enabling, so a faulty feature can be turned off without redeploying
+- **Build, Break, Heal**: Manual requests are the bottleneck. A self-service platform and a temporary environment per Pull Request remove the waiting, Chaos Engineering finds weaknesses under control before users do, and a self-healing loop reduces human handling
 
 #### Technical Architecture
 
-- **Event storming technique**: Practical method for modeling business processes  
-- Use **event-driven communication** instead of synchronous calls  
-- **Integration patterns**: When to use sync, async, pub/sub, streaming  
-- **Compute spectrum**: Criteria for choosing between VM, containers, and serverless  
+- **VPC Peering and Transit Gateway**: Peering is a direct, cheap and simple link but does not forward traffic through a third VPC, so every pair needs its own connection. Transit Gateway is one hub for many VPCs and also connects VPN and Direct Connect
+- **Multi-account separation**: Strict separation multiplies the number of connections, which is why one central hub is easier to manage than many separate links
+- **Inspection VPC and Hybrid Cloud**: Traffic between networks passes through one central inspection point, and hybrid links must balance security against operating cost
 
-#### Modernization Strategy
+#### Resilience Strategy
 
-- **Phased approach**: No rushing — follow a clear roadmap  
-- **7Rs framework**: Multiple modernization paths depending on the application  
-- **ROI measurement**: Cost reduction + business agility  
+- **Gray Failure**: A component reports healthy while users still hit errors, which explains why a Multi-AZ design that is right in theory can still collapse, so observation from the user point of view is needed
+- **Static Stability**: When one Availability Zone fails, the system keeps running without creating new resources during the incident. The trade-off is keeping spare capacity ready in each zone
+- **ARC Zonal Shift**: Moves traffic away from the impaired Availability Zone to healthy ones for a fast response
+- **RTO, RPO and SLO**: RTO is the maximum downtime, RPO is the maximum data loss and SLO is a measurable service target. Lower targets cost more, so they show whether a design is enough for its purpose
 
 ### Applying to Work
 
-- **Apply DDD** to current projects: Event storming sessions with business teams  
-- **Refactor microservices**: Use bounded contexts to define service boundaries  
-- **Implement event-driven patterns**: Replace some sync calls with async messaging  
-- **Adopt serverless**: Pilot AWS Lambda for suitable use cases  
-- **Try Amazon Q Developer**: Integrate into the dev workflow to boost productivity  
+- **Scan security at the coding stage**: Bring vulnerability scanning into writing code and pull requests instead of waiting until release
+- **Choose the release strategy by risk**: Use Canary or Blue/Green for large changes and combine with a Feature Flag to switch features on and off
+- **Reduce manual work and test failure on purpose**: Use a temporary environment per Pull Request, and upgrade the load testing already done for the event registration project into controlled fault tests
+- **Choose the network connection by scale**: VPC Peering for a few VPCs, Transit Gateway when many VPCs or accounts connect, and an Inspection VPC when traffic must be checked
+- **Design for Availability Zone failure**: Treat Multi-AZ as not enough, set RTO, RPO and SLO for each function, prepare Static Stability and know how to use ARC Zonal Shift
 
 ### Event Experience
 
-Attending the **“GenAI-powered App-DB Modernization”** workshop was extremely valuable, giving me a comprehensive view of modernizing applications and databases using advanced methods and tools. Key experiences included:
+Attendance at the **“Cloud Mastery x FCAJ: CloudOps”** workshop, held on the morning of 12/12/2026 on the 26th floor of Bitexco Financial Tower, as an attendee. Key experiences included:
 
-#### Learning from highly skilled speakers
-- Experts from AWS and major tech organizations shared **best practices** in modern application design.  
-- Through real-world case studies, I gained a deeper understanding of applying **DDD** and **Event-Driven Architecture** to large projects.  
+#### Learning from real systems
+- Content came from real enterprise operations, from strict multi-account separation in banking to the failure of a whole Availability Zone.
 
-#### Hands-on technical exposure
-- Participating in **event storming** sessions helped me visualize how to **model business processes** into domain events.  
-- Learned how to **split microservices** and define **bounded contexts** to manage large-system complexity.  
-- Understood trade-offs between **synchronous and asynchronous communication** and integration patterns like **pub/sub, point-to-point, streaming**.  
+#### A full CloudOps cycle
+- The four topics followed one line, from security when writing code and safe release, through automated operations and network connection, to resilience when a zone fails.
 
-#### Leveraging modern tools
-- Explored **Amazon Q Developer**, an AI tool for SDLC support from planning to maintenance.  
-- Learned to **automate code transformation** and pilot serverless with **AWS Lambda** to improve productivity.  
-
-#### Networking and discussions
-- The workshop offered opportunities to exchange ideas with experts, peers, and business teams, enhancing the **ubiquitous language** between business and tech.  
-- Real-world examples reinforced the importance of the **business-first approach** rather than focusing solely on technology.  
-
-#### Lessons learned
-- Applying DDD and event-driven patterns reduces **coupling** while improving **scalability** and **resilience**.  
-- Modernization requires a **phased approach** with **ROI measurement**; rushing the process can be risky.  
-- AI tools like Amazon Q Developer can significantly **boost productivity** when integrated into the current workflow.  
+#### Team game
+- The workshop closed with the **“Đồng lòng diệt boss”** game on a platform developed by the FCAJ team, with nearly 200 students answering questions together.
 
 #### Some event photos
-*Add your event photos here*  
+![Group photo at Cloud Mastery x FCAJ: CloudOps](/images/4-EventParticipated/4.3-Event3/event-3-group.jpg)
 
-> Overall, the event not only provided technical knowledge but also helped me reshape my thinking about application design, system modernization, and cross-team collaboration.
+![Photo at Cloud Mastery x FCAJ: CloudOps](/images/4-EventParticipated/4.3-Event3/event-3-talk.jpg)
+
+> Overall, the workshop gave a full view of the CloudOps cycle, from secure code and safe release to operations and resilience.
