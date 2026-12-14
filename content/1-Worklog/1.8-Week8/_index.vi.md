@@ -24,4 +24,3 @@ pre: " <b> 1.8. </b> "
 * Hiểu vấn đề ECS Gateway giải quyết: dựng ingress riêng cho từng service ECS vừa tốn thời gian vừa dễ làm cấu hình thiếu nhất quán.
 * Nắm ý chính: ECS Gateway tự động hóa việc quản lý ingress; Platform team thiết lập một lần, Application team chỉ cần kết nối service vào.
 * Nắm các giới hạn chính và trường hợp phù hợp, đồng thời phân biệt ECS Gateway là lớp tự động hóa chứ không phải một loại load balancer mới.
-* Đăng bài lên group AWS Study Group VN kèm sơ đồ minh họa.

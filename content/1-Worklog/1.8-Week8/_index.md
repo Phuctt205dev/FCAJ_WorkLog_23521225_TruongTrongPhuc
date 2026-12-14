@@ -24,4 +24,3 @@ pre: " <b> 1.8. </b> "
 * Understood the problem ECS Gateway solves: setting up ingress separately for every ECS service is slow and leads to inconsistent configuration.
 * Understood the main idea: ECS Gateway automates ingress management; the Platform team sets it up once and Application teams only connect their services.
 * Understood its main limitations and when it fits, and that it is an automation layer rather than a new type of load balancer.
-* Published the article in the AWS Study Group VN Facebook group together with an illustration diagram.
