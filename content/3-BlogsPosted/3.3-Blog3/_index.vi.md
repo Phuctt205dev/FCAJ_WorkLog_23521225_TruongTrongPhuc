@@ -32,7 +32,8 @@ Phù hợp khi muốn bắt đầu nhanh hoặc làm việc ở tài khoản ph�
 
 ## Hướng dẫn
 
-1. Quản trị viên bật role manager trong IAM console.
-2. Người dùng tạo tài nguyên, ví dụ hàm Lambda, trong console của một dịch vụ được hỗ trợ.
-3. Console gọi AcquireRole, API này chọn role template rồi tạo role mới hoặc dùng lại role khớp.
-4. Role được gắn vào tài nguyên, và CloudTrail ghi lại sự kiện AcquireRole.
+1. Dùng một tài khoản phát triển hoặc thử nghiệm, đăng nhập bằng người dùng có quyền thay đổi cài đặt IAM của tài khoản.
+2. Mở IAM console, vào Account settings, tìm mục role manager và chọn Enable.
+3. Mở Lambda console và tạo một hàm mới, giữ nguyên lựa chọn role mặc định do role manager cung cấp.
+4. Mở role vừa tạo trong IAM console để xem trust policy, các quyền và role template nguồn. Có thể tìm sự kiện AcquireRole trong CloudTrail để biết role được tạo lúc nào.
+5. Thu hẹp quyền của role về đúng những gì hàm cần, rồi chạy lại hàm để kiểm tra vẫn hoạt động.

@@ -31,6 +31,8 @@ It suits many web or API services where Platform and Application team responsibi
 
 ## Guide
 
-1. The Platform team creates a Gateway and chooses the network and security settings.
-2. The Gateway is associated with one or more ECS clusters.
-3. Each service adds a gateway connector; ECS then builds the load balancer, certificate and routing, and gives the service its own HTTPS address.
+1. Prepare an ECS cluster with a service that uses the awsvpc network mode, and an IAM role that lets ECS create load balancers, certificates and security groups.
+2. In the ECS console, create a Gateway with a name, the IAM role above, public or internal access, and the subnets. Check carefully because the name, access type and subnets cannot be changed after creation.
+3. Associate the Gateway with the cluster that contains the service.
+4. Create or update the service, add a gateway connector and name the container port that receives requests.
+5. Wait until the gateway route becomes ACTIVE, then open the HTTPS address of the service to check it.

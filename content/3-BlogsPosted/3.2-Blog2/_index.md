@@ -32,7 +32,8 @@ It suits functions that make many calls to services with a separate address in e
 
 ## Guide
 
-1. Lambda sets the endpoint address and a token in the environment variables of each execution environment.
-2. The function sends a GET request with the token to the endpoint, or uses the Powertools for AWS Lambda library to do this.
-3. The endpoint returns the AZ ID, and the function keeps it for later calls.
-4. The function picks a resource in the same AZ, or uses a fallback resource if there is none.
+1. Prepare a Lambda function and a resource with copies in several AZs, such as ElastiCache, then note the AZ ID and address of each copy.
+2. Add the Powertools for AWS Lambda library to the function. It is available for Python, TypeScript, Java and .NET.
+3. Use the Powertools metadata utility to get the AZ ID of the function. The library keeps the result for later calls.
+4. Compare this AZ ID with the list from step 1 to pick the copy in the same AZ, and set a fallback copy for when none matches.
+5. Write the AZ ID and the chosen address to the log, then run the function a few times to check that it picks correctly.

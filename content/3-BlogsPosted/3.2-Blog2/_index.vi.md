@@ -32,7 +32,8 @@ Phù hợp khi hàm gọi nhiều lần tới dịch vụ có địa chỉ riên
 
 ## Hướng dẫn
 
-1. Lambda tự đặt sẵn địa chỉ endpoint và token trong biến môi trường của mỗi môi trường chạy.
-2. Hàm gửi yêu cầu GET kèm token tới endpoint, hoặc dùng thư viện Powertools for AWS Lambda để làm việc này.
-3. Endpoint trả về AZ ID, hàm lưu lại để dùng cho các lần gọi sau.
-4. Hàm chọn tài nguyên cùng AZ, nếu không có thì dùng tài nguyên dự phòng.
+1. Chuẩn bị một hàm Lambda và một tài nguyên có bản ở nhiều AZ, ví dụ ElastiCache, rồi ghi lại AZ ID và địa chỉ của từng bản.
+2. Thêm thư viện Powertools for AWS Lambda vào hàm. Thư viện có sẵn cho Python, TypeScript, Java và .NET.
+3. Dùng tiện ích metadata của Powertools để lấy AZ ID của hàm. Thư viện tự lưu kết quả cho các lần gọi sau.
+4. So AZ ID này với danh sách ở bước 1 để chọn bản cùng AZ, và đặt sẵn một bản dự phòng khi không có bản nào khớp.
+5. Ghi AZ ID và địa chỉ đã chọn ra log, chạy thử vài lần để kiểm tra hàm chọn đúng.

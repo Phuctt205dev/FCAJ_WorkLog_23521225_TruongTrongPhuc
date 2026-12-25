@@ -31,6 +31,8 @@ Phù hợp khi có nhiều service web hoặc API và đã tách vai giữa hai 
 
 ## Hướng dẫn
 
-1. Platform team tạo Gateway và chọn các thiết lập mạng, bảo mật.
-2. Gắn Gateway vào một hoặc nhiều cluster.
-3. Mỗi service thêm gateway connector; ECS dựng load balancer, chứng chỉ và định tuyến, rồi cấp cho service một địa chỉ HTTPS riêng.
+1. Chuẩn bị một cluster ECS có service dùng chế độ mạng awsvpc, và một IAM role cho phép ECS tạo load balancer, chứng chỉ và security group.
+2. Trong ECS console, tạo Gateway với tên, IAM role ở trên, loại truy cập từ internet hoặc chỉ trong mạng nội bộ, và các subnet. Nên kiểm tra kỹ vì tên, loại truy cập và subnet không đổi được sau khi tạo.
+3. Gắn Gateway vào cluster chứa service.
+4. Tạo hoặc cập nhật service, thêm gateway connector và chỉ ra cổng của container sẽ nhận request.
+5. Chờ gateway route chuyển sang trạng thái ACTIVE, rồi mở địa chỉ HTTPS của service để kiểm tra.

@@ -32,7 +32,8 @@ It suits getting started quickly or working in a development account. Role manag
 
 ## Guide
 
-1. An administrator turns on role manager in the IAM console.
-2. A user creates a resource, such as a Lambda function, in the console of a supported service.
-3. The console calls AcquireRole, which picks a role template and either creates a new role or reuses a matching one.
-4. The role is attached to the resource, and CloudTrail records the AcquireRole event.
+1. Use a development or test account and sign in as a user who can change the IAM settings of the account.
+2. Open the IAM console, go to Account settings, find the role manager section and choose Enable.
+3. Open the Lambda console and create a new function, keeping the default role that role manager provides.
+4. Open the new role in the IAM console to review its trust policy, permissions and source role template. The AcquireRole event in CloudTrail shows when the role was created.
+5. Narrow the role down to the permissions the function needs, then run the function again to check that it still works.
