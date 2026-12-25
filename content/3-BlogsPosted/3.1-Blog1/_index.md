@@ -8,7 +8,7 @@ pre: " <b> 3.1. </b> "
 
 # AMAZON ECS GATEWAY: HOW DOES AWS AUTOMATE CONTAINER INGRESS?
 
-Amazon ECS Gateway is a feature announced by AWS on 20/10/2026 that automatically manages ingress, the entry path for external traffic, for services running on Amazon ECS. Without it, each service needs its own load balancer, HTTPS certificate, firewall and routing rules, which is slow and easily leads to inconsistent configuration. This article summarizes the AWS documentation for readers new to containers and has not been validated through a real deployment.
+Amazon ECS Gateway is a feature recently announced by AWS that automatically manages ingress, the entry path for external traffic, for services running on Amazon ECS. Without it, each service needs its own load balancer, HTTPS certificate, firewall and routing rules, which is slow and easily leads to inconsistent configuration. This article summarizes the AWS documentation for readers new to containers and has not been validated through a real deployment.
 
 Key points to know:
 

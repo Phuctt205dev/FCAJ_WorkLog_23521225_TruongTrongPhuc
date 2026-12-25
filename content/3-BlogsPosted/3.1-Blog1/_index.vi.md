@@ -8,7 +8,7 @@ pre: " <b> 3.1. </b> "
 
 # AMAZON ECS GATEWAY: AWS TỰ ĐỘNG HÓA "LỐI VÀO" CHO CONTAINER NHƯ THẾ NÀO?
 
-Amazon ECS Gateway là tính năng AWS công bố ngày 20/10/2026, giúp tự động quản lý ingress (lối vào cho traffic từ bên ngoài) cho các service chạy trên Amazon ECS. Khi chưa có Gateway, mỗi service đều phải tự dựng load balancer, chứng chỉ HTTPS, tường lửa và quy tắc định tuyến, vừa chậm vừa dễ làm cấu hình giữa các nơi bị lệch nhau. Bài viết tổng hợp từ tài liệu chính thức của AWS cho những bạn mới tiếp cận container, chưa qua triển khai thực tế.
+Amazon ECS Gateway là tính năng được AWS công bố gần đây, giúp tự động quản lý ingress (lối vào cho traffic từ bên ngoài) cho các service chạy trên Amazon ECS. Khi chưa có Gateway, mỗi service đều phải tự dựng load balancer, chứng chỉ HTTPS, tường lửa và quy tắc định tuyến, vừa chậm vừa dễ làm cấu hình giữa các nơi bị lệch nhau. Bài viết tổng hợp từ tài liệu chính thức của AWS cho những bạn mới tiếp cận container, chưa qua triển khai thực tế.
 
 Các điểm chính cần nắm:
 
