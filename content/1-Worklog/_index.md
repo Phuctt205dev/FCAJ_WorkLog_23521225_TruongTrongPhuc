@@ -6,7 +6,7 @@ chapter: false
 pre: " <b> 1. </b> "
 ---
 
-The worklog records the work done each week during the internship at FCAJ. The first 7 weeks build an online event registration platform on AWS, and weeks 8 to 11 study new AWS features and share them as articles.
+The worklog records the work done each week during the internship at FCAJ. The first 7 weeks build an online event registration platform on AWS, weeks 8 to 11 study new AWS features and share them as articles, and weeks 12 and 13 review the architecture and improve the monitoring of the project.
 
 **Week 1:** [Getting familiar with FCAJ and building the project Proposal](1.1-week1/)
 
@@ -30,4 +30,8 @@ The worklog records the work done each week during the internship at FCAJ. The f
 
 **Week 11:** [Learning IAM Role Manager and attending the CloudOps workshop](1.11-week11/)
 
-**Week 12:** [Doing task N...](1.12-week12/)
+**Week 12:** [Reviewing AWS services and drawing the project architecture](1.12-week12/)
+
+**Week 13:** [Extending alarms and measuring the project load on AWS again](1.13-week13/)
+
+**Week 14:** [Doing task P...](1.14-week14/)

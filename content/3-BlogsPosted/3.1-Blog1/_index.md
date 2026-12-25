@@ -25,7 +25,7 @@ It suits many web or API services where Platform and Application team responsibi
 
 ## Link
 
-* [Original post in the AWS Study Group VN Facebook group](https://www.facebook.com/photo?fbid=1687701069817331&set=gm.2343508083080817&idorvanity=660548818043427) (posted on 20/11/2026)
+* [Original post in the AWS Study Group VN Facebook group](https://www.facebook.com/photo?fbid=1687701069817331&set=gm.2343508083080817&idorvanity=660548818043427)
 * [AWS News Blog - Introducing Amazon ECS Gateway](https://aws.amazon.com/blogs/aws/introducing-amazon-ecs-gateway-a-fully-managed-ingress-solution-for-ecs-services/)
 * [Amazon ECS Developer Guide - Amazon ECS Gateway](https://docs.aws.amazon.com/AmazonECS/latest/developerguide/gateway-overview.html)
 

@@ -1,58 +1,28 @@
 ---
 title: "Worklog Tuần 12"
-date: 2024-01-01
+date: 2026-12-18
 weight: 12
 chapter: false
-pre: " <b> 1.12 </b> "
+pre: " <b> 1.12. </b> "
 ---
-{{% notice warning %}}
-⚠️ **Lưu ý:** Các thông tin dưới đây chỉ nhằm mục đích tham khảo, vui lòng **không sao chép nguyên văn** cho bài báo cáo của bạn kể cả warning này.
-{{% /notice %}}
 
 ### Mục tiêu tuần 12:
 
-* Kết nối, làm quen với các thành viên trong First Cloud AI Journey.
-* Hiểu dịch vụ AWS cơ bản, cách dùng console & CLI.
+* Rà soát lại các dịch vụ AWS của dự án sau giai đoạn triển khai và kiểm thử.
+* Làm rõ lý do mỗi dịch vụ phù hợp với vai trò đang đảm nhận.
+* Hệ thống lại kiến trúc và luồng đặt vé của dự án bằng sơ đồ.
 
 ### Các công việc cần triển khai trong tuần này:
-| Thứ | Công việc                                                                                                                                                                                   | Ngày bắt đầu | Ngày hoàn thành | Nguồn tài liệu                            |
-| --- | ------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- | ------------ | --------------- | ----------------------------------------- |
-| 2   | - Làm quen với các thành viên FCAJ <br> - Đọc và lưu ý các nội quy, quy định tại đơn vị thực tập                                                                                             | 11/08/2025   | 11/08/2025      |
-| 3   | - Tìm hiểu AWS và các loại dịch vụ <br>&emsp; + Compute <br>&emsp; + Storage <br>&emsp; + Networking <br>&emsp; + Database <br>&emsp; + ... <br>                                            | 12/08/2025   | 12/08/2025      | <https://cloudjourney.awsstudygroup.com/> |
-| 4   | - Tạo AWS Free Tier account <br> - Tìm hiểu AWS Console & AWS CLI <br> - **Thực hành:** <br>&emsp; + Tạo AWS account <br>&emsp; + Cài AWS CLI & cấu hình <br> &emsp; + Cách sử dụng AWS CLI | 13/08/2025   | 13/08/2025      | <https://cloudjourney.awsstudygroup.com/> |
-| 5   | - Tìm hiểu EC2 cơ bản: <br>&emsp; + Instance types <br>&emsp; + AMI <br>&emsp; + EBS <br>&emsp; + ... <br> - Các cách remote SSH vào EC2 <br> - Tìm hiểu Elastic IP   <br>                  | 14/08/2025   | 15/08/2025      | <https://cloudjourney.awsstudygroup.com/> |
-| 6   | - **Thực hành:** <br>&emsp; + Tạo EC2 instance <br>&emsp; + Kết nối SSH <br>&emsp; + Gắn EBS volume                                                                                         | 15/08/2025   | 15/08/2025      | <https://cloudjourney.awsstudygroup.com/> |
 
+| Thứ | Công việc | Ngày bắt đầu | Ngày hoàn thành | Nguồn tài liệu |
+| --- | --- | --- | --- | --- |
+| 5 | - So sánh cách vận hành và tính phí của EC2 trong kiến trúc ban đầu với Lambda đang dùng.<br>- Xem lại cách S3 và CloudFront phối hợp để lưu trữ và phân phối giao diện website.<br>- Xem lại vai trò của DynamoDB trong lưu trữ dữ liệu và của CloudWatch trong giám sát. | 17/12/2026 | 17/12/2026 | [Amazon EC2](https://aws.amazon.com/ec2/); [AWS Lambda](https://aws.amazon.com/lambda/); [Amazon S3](https://aws.amazon.com/s3/); [Amazon CloudFront](https://aws.amazon.com/cloudfront/); [Amazon DynamoDB](https://aws.amazon.com/dynamodb/); [Amazon CloudWatch](https://aws.amazon.com/cloudwatch/) |
+| 6 | - Vẽ sơ đồ kiến trúc của dự án theo cấu hình Terraform hiện tại, thể hiện vai trò của từng dịch vụ.<br>- Đối chiếu mã nguồn phần đặt vé và vẽ sơ đồ luồng xử lý của một lượt đặt vé. | 18/12/2026 | 18/12/2026 | [DynamoDB Developer Guide](https://docs.aws.amazon.com/amazondynamodb/latest/developerguide/transaction-apis.html) |
 
 ### Kết quả đạt được tuần 12:
 
-* Hiểu AWS là gì và nắm được các nhóm dịch vụ cơ bản: 
-  * Compute
-  * Storage
-  * Networking 
-  * Database
-  * ...
-
-* Đã tạo và cấu hình AWS Free Tier account thành công.
-
-* Làm quen với AWS Management Console và biết cách tìm, truy cập, sử dụng dịch vụ từ giao diện web.
-
-* Cài đặt và cấu hình AWS CLI trên máy tính bao gồm:
-  * Access Key
-  * Secret Key
-  * Region mặc định
-  * ...
-
-* Sử dụng AWS CLI để thực hiện các thao tác cơ bản như:
-
-  * Kiểm tra thông tin tài khoản & cấu hình
-  * Lấy danh sách region
-  * Xem dịch vụ EC2
-  * Tạo và quản lý key pair
-  * Kiểm tra thông tin dịch vụ đang chạy
-  * ...
-
-* Có khả năng kết nối giữa giao diện web và CLI để quản lý tài nguyên AWS song song.
-* ...
-
-
+* Hiểu EC2 tính phí theo thời gian máy chủ chạy còn Lambda chỉ tính phí khi có xử lý, nên Lambda hợp hơn với website đăng ký sự kiện có lượng truy cập không đều.
+* Hiểu S3 chỉ giữ các tệp giao diện, còn CloudFront là địa chỉ truy cập duy nhất, giúp website dùng HTTPS và tải nhanh hơn.
+* Hiểu DynamoDB không cần quản lý máy chủ nên đi cùng Lambda mà không thêm phần hạ tầng phải vận hành.
+* Hiểu CloudWatch không phục vụ người dùng trực tiếp mà cho biết các dịch vụ còn lại đang hoạt động ra sao.
+* Nắm thứ tự xử lý một lượt đặt vé, từ nhận diện yêu cầu gửi lại, kiểm tra vé đã có và số chỗ còn lại đến bước ghi dữ liệu.

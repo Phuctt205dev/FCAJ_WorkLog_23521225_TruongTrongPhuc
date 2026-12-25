@@ -6,7 +6,7 @@ chapter: false
 pre: " <b> 1. </b> "
 ---
 
-Worklog ghi lại công việc theo từng tuần trong thời gian thực tập tại FCAJ. 7 tuần đầu xây dựng nền tảng đăng ký sự kiện trực tuyến trên AWS, tuần 8 đến 11 tìm hiểu các tính năng mới của AWS và chia sẻ thành bài viết.
+Worklog ghi lại công việc theo từng tuần trong thời gian thực tập tại FCAJ. 7 tuần đầu xây dựng nền tảng đăng ký sự kiện trực tuyến trên AWS, tuần 8 đến 11 tìm hiểu các tính năng mới của AWS và chia sẻ thành bài viết, tuần 12 và 13 rà soát kiến trúc và nâng cấp phần giám sát của dự án.
 
 **Tuần 1:** [Làm quen FCAJ và xây dựng Proposal cho đề tài](1.1-week1/)
 
@@ -30,4 +30,8 @@ Worklog ghi lại công việc theo từng tuần trong thời gian thực tập
 
 **Tuần 11:** [Tìm hiểu IAM Role Manager và tham dự workshop CloudOps](1.11-week11/)
 
-**Tuần 12:** [Làm công việc N...](1.12-week12/)
+**Tuần 12:** [Rà soát các dịch vụ AWS và vẽ sơ đồ kiến trúc của dự án](1.12-week12/)
+
+**Tuần 13:** [Mở rộng cảnh báo và đo lại tải của dự án trên AWS](1.13-week13/)
+
+**Tuần 14:** [Làm công việc P...](1.14-week14/)

@@ -1,36 +1,38 @@
 ---
 title: "Blog 2"
-date: 2026-12-04
+date: 2026-12-11
 weight: 2
 chapter: false
 pre: " <b> 3.2. </b> "
 ---
 
-# AWS LAMBDA WEB FUNCTIONS: CHẠY ỨNG DỤNG HTTP NODE.JS TRÊN LAMBDA KHÔNG CẦN ADAPTER
+# AWS LAMBDA METADATA ENDPOINT: TỐI ƯU ĐỘ TRỄ KHI LAMBDA TRUY CẬP TÀI NGUYÊN Ở NHIỀU AVAILABILITY ZONE
 
-AWS Lambda Web Functions là hình thức mới của Lambda, được AWS công bố ngày 12/10/2026. Web app là một server mở cổng chờ request, còn Lambda truyền thống chạy theo sự kiện, nên trước đây phải viết lại server thành event handler hoặc dùng adapter. Web Functions cho phép chạy thẳng server HTTP trên Lambda. Bài viết tổng hợp từ tài liệu chính thức của AWS cho những bạn mới tiếp cận serverless, chưa qua triển khai thực tế.
+AWS Lambda Metadata Endpoint là tính năng cho phép hàm Lambda biết mình đang chạy ở Availability Zone (AZ) nào, được AWS công bố gần đây. Lambda rải môi trường chạy ra nhiều AZ nhưng trước đây hàm không biết mình ở đâu, nên dễ gọi sang tài nguyên ở AZ khác, làm tăng độ trễ và phí truyền dữ liệu. Bài viết tổng hợp từ tài liệu chính thức của AWS cho những bạn mới tiếp cận serverless, chưa qua triển khai thực tế.
 
 Các điểm chính cần nắm:
 
-* Giữ nguyên server và framework đang dùng như Express hay Hono, không cần adapter.
-* Ba khái niệm cần nhớ: Web Function chứa ứng dụng, Revision là ảnh chụp bất biến của code và cấu hình, Endpoint là địa chỉ HTTPS nhận request.
-* Nhiều request dùng chung một môi trường chạy, Lambda tự mở rộng theo lưu lượng và về 0 khi rảnh.
-* Có một số giới hạn cần kiểm tra trước, như cold start sau khi về 0 và endpoint luôn truy cập được từ internet.
+* Metadata endpoint là một API HTTP cục bộ trong môi trường chạy của Lambda, trả về AZ ID của hàm, ví dụ use1-az1.
+* Nên so sánh bằng AZ ID thay vì tên AZ, vì AZ ID luôn trỏ đến đúng một vị trí vật lý trên mọi tài khoản AWS.
+* Khi biết AZ ID, hàm chọn được tài nguyên cùng AZ để giảm độ trễ và phí truyền dữ liệu; tính năng này không tính thêm phí.
+* Có một số điểm cần lưu ý, như luôn cần phương án dự phòng khi không có tài nguyên cùng AZ, và phải lấy lại AZ ID sau khi khôi phục từ SnapStart.
 
-Phù hợp cho web app, API và microservices; xử lý theo sự kiện vẫn nên dùng Lambda truyền thống (Event Functions). Web Functions bổ sung thêm một cách chạy trên Lambda chứ không thay thế cách cũ.
+Phù hợp khi hàm gọi nhiều lần tới dịch vụ có địa chỉ riêng cho từng AZ, như ElastiCache hay RDS read replica. Metadata endpoint không đổi cách Lambda chạy mà bổ sung một thông tin còn thiếu là hàm đang ở AZ nào.
 
 ## Hình ảnh
 
-![Sơ đồ Lambda Web Functions](/images/3-BlogsPosted/3.2-Blog2/lambda-web-functions.png)
+![Sơ đồ Lambda Metadata Endpoint](/images/3-BlogsPosted/3.2-Blog2/lambda-metadata-endpoint.png)
 
 ## Link
 
-* Đã đăng lên group Facebook AWS Study Group VN ngày 04/12/2026, đang chờ admin duyệt.
-* [AWS News Blog - Announcing AWS Lambda Web Functions](https://aws.amazon.com/blogs/aws/announcing-aws-lambda-web-functions-for-fast-consistent-web-app-performance-anywhere/)
-* [AWS Lambda Developer Guide - Web Functions](https://docs.aws.amazon.com/lambda/latest/dg/web-functions.html)
+* [Bài gốc trên group Facebook AWS Study Group VN](https://www.facebook.com/photo?fbid=1723250879595683&set=gm.2378887396209552&idorvanity=660548818043427)
+* [AWS What's New - AWS Lambda now supports Availability Zone metadata](https://aws.amazon.com/about-aws/whats-new/2026/03/lambda-availability-zone-metadata/)
+* [AWS Compute Blog - Reducing cross-AZ latency with the AWS Lambda metadata endpoint](https://aws.amazon.com/blogs/compute/reducing-cross-az-latency-with-the-aws-lambda-metadata-endpoint/)
+* [AWS Lambda Developer Guide - Using the Lambda metadata endpoint](https://docs.aws.amazon.com/lambda/latest/dg/configuration-metadata-endpoint.html)
 
 ## Hướng dẫn
 
-1. Viết server như bình thường và cho server lắng nghe đúng địa chỉ do Lambda cung cấp.
-2. Đóng gói code rồi deploy; Lambda tạo function và trả về một URL HTTPS.
-3. Khi có request, Lambda tạo môi trường chạy, tự thêm hoặc bớt theo lưu lượng.
+1. Lambda tự đặt sẵn địa chỉ endpoint và token trong biến môi trường của mỗi môi trường chạy.
+2. Hàm gửi yêu cầu GET kèm token tới endpoint, hoặc dùng thư viện Powertools for AWS Lambda để làm việc này.
+3. Endpoint trả về AZ ID, hàm lưu lại để dùng cho các lần gọi sau.
+4. Hàm chọn tài nguyên cùng AZ, nếu không có thì dùng tài nguyên dự phòng.

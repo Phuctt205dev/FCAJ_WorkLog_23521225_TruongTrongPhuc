@@ -25,7 +25,7 @@ Phù hợp khi có nhiều service web hoặc API và đã tách vai giữa hai 
 
 ## Link
 
-* [Bài gốc trên group Facebook AWS Study Group VN](https://www.facebook.com/photo?fbid=1687701069817331&set=gm.2343508083080817&idorvanity=660548818043427) (đăng ngày 20/11/2026)
+* [Bài gốc trên group Facebook AWS Study Group VN](https://www.facebook.com/photo?fbid=1687701069817331&set=gm.2343508083080817&idorvanity=660548818043427)
 * [AWS News Blog - Introducing Amazon ECS Gateway](https://aws.amazon.com/blogs/aws/introducing-amazon-ecs-gateway-a-fully-managed-ingress-solution-for-ecs-services/)
 * [Amazon ECS Developer Guide - Amazon ECS Gateway](https://docs.aws.amazon.com/AmazonECS/latest/developerguide/gateway-overview.html)
 
